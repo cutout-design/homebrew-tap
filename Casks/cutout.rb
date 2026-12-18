@@ -1,6 +1,6 @@
 cask "cutout" do
-  version "2.3.4"
-  sha256 "bc94800399311094053f12b25c12952e6e5bcffd4c352fc168213123117409fa"
+  version "2.3.5"
+  sha256 "564523cd3b7e9695315c0f7c47a45f13dc58ab110f9d63219565f4b91b55866b"
 
   url "https://github.com/cutout-design/cutout/releases/download/v#{version}/Cutout-#{version}.dmg"
   name "Cutout"
